@@ -1,0 +1,7 @@
+{
+  "name": "Smart OD & Leave Management System",
+  "description": "A comprehensive college management system featuring Role-Based Access Control (RBAC) for Students, Faculty, Club Presidents, and HODs to manage leave and On-Duty (OD) requests with automated attendance tracking.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
