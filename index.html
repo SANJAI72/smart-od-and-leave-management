@@ -1,27 +1,205 @@
-
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Smart OD & Leave Management System</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-<script type="importmap">
-{
-  "imports": {
-    "recharts": "https://esm.sh/recharts@^3.6.0",
-    "react/": "https://esm.sh/react@^19.2.3/",
-    "react": "https://esm.sh/react@^19.2.3",
-    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
-    "@google/genai": "https://esm.sh/@google/genai@^1.37.0"
-  }
-}
-</script>
-<link rel="stylesheet" href="/index.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sanjai | Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" />
+  <style>
+    .typed-text {
+      color: #007bff;
+      font-weight: bold;
+    }
+
+    /* Sticky Navbar */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 999;
+      background: white;
+    }
+  </style>
 </head>
-<body class="bg-slate-50 text-slate-900">
-    <div id="root"></div>
-<script type="module" src="/index.tsx"></script>
-</body>
-</html>
+
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">SANJAI.V</div>
+    <input type="checkbox" id="menu-toggle" hidden>
+    <label for="menu-toggle" class="menu-icon"><i class="fas fa-bars"></i></label>
+    <ul class="nav-links">
+      <li><a href="#">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <div id="particles-js">
+    <section class="hero">
+      <div class="hero-left">
+        <p class="tagline">WEB DESIGN & BUILD BRANDS</p>
+        <h1>
+          Hi, I am <span>SANJAI.V</span><br>
+          <span class="typed-text"></span>
+        </h1>
+        <div class="buttons">
+          <a href="#contact" class="btn primary">Hire me</a>
+          <a href="SANJAI_V.pdf" class="btn outline" download>Download CV</a>
+        </div>
+      </div>
+      
+    </section>
+  </div>
+
+  <!-- About Section -->
+  <section id="about" class="about-section">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-img">
+          <img src="sanjay.jpg" alt="Sanjai Profile Picture">
+        </div>
+        <div class="about-content">
+          <h5 class="section-subtitle">MY INTRODUCTION</h5>
+          <h2>About Me</h2>
+          <p>
+            I'm Sanjai.v, a frontend developer from Chennai,Tamil Nadu.
+            I enjoy building responsive and user-friendly websites.
+            Skilled in HTML, CSS, and JavaScript with hands-on project experience.
+          </p>
+          <p><em>“Design is intelligence made visible. Code brings it to life.”</em></p>
+
+          <div class="about-details">
+            <p><strong>Name:</strong> Sanjai.V</p>
+            <p><strong>Date of birth:</strong> August 20, 2005</p>
+            <p><strong>Address:</strong> Chennai, Tamil Nadu, India</p>
+            <p><strong>Zip code:</strong> 600018</p>
+            <p><strong>Email:</strong> sanjaivijaykumar20@gmail.com</p>
+            <p><strong>Phone:</strong> +91-7305599234</p>
+          </div>
+          <div class="interests">
+            <span><i class="fas fa-music"></i> Music</span>
+            <span><i class="fas fa-plane"></i> Travel</span>
+            <span><i class="fas fa-film"></i> Movie</span>
+            <span><i class="fas fa-futbol"></i> Sports</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+<section id="skills" class="skills-section">
+  <h2>My Skills</h2>
+  <div class="skills-slider">
+    <div class="skills-track">
+      <div class="skill-card">
+        <img src="html (2).png" alt="HTML">
+        <h4>HTML</h4>
+        <div class="level-label">70%</div>
+      </div>
+      <div class="skill-card">
+        <img src="css.png" alt="CSS">
+        <h4>CSS</h4>
+        <div class="level-label">60%</div>
+      </div>
+      <div class="skill-card">
+        <img src="javascript.png" alt="JavaScript">
+        <h4>JavaScript</h4>
+        <div class="level-label">35%</div>
+      </div>
+      <div class="skill-card">
+        <img src="mysql.webp" alt="MySQL">
+        <h4>MySQL</h4>
+        <div class="level-label">50%</div>
+      </div>
+      <div class="skill-card">
+        <img src="java.jpg" alt="Java">
+        <h4>Java</h4>
+        <div class="level-label">55%</div>
+      </div>
+      <div class="skill-card">
+        <img src="github.png" alt="GitHub">
+        <h4>GitHub</h4>
+        <div class="level-label">40%</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <!-- Projects Section -->
+  <section id="projects" class="projects-section">
+    <h2 class="section-title">My Projects</h2>
+    <div class="projects-grid">
+      <div class="project-card">
+        <img src="" alt="personal portfolio" />
+        <div class="project-info">
+          <h3>Portfolio</h3>
+          <p>HTML, CSS, JavaScript</p>
+          <a href="#" target="_blank">View Project</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <img src="./assets/neolearn.png" alt="Neo Learning" />
+        <div class="project-info">
+          <h3>Learning Institute</h3>
+          <p>HTML, CSS, JS</p>
+          <a href="https://github.com/SANJAI72" target="_blank">View Project</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <img src="" alt="OD and Leave management" />
+        <div class="project-info">
+          <h3>Portfolio Website</h3>
+          <p>HTML, CSS, JS</p>
+          <a href="/" target="_blank">View Project</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact-section">
+    <div class="container">
+      <h2 class="section-title">Get In Touch</h2>
+      <form class="contact-form" onsubmit="handleFormSubmit(event)">
+        <div class="form-group">
+          <label for="name" hidden>Name</label>
+          <input type="text" id="name" name="name" placeholder="Your Name" required />
+        </div>
+        <div class="form-group">
+          <label for="email" hidden>Email</label>
+          <input type="email" id="email" name="email" placeholder="Your Email" required />
+        </div>
+        <div class="form-group">
+          <label for="message" hidden>Message</label>
+          <textarea rows="5" id="message" name="message" placeholder="Your Message" required></textarea>
+        </div>
+        <div class="button-group">
+          <button type="button" class="btn primary" onclick="sendWhatsApp()">Send Message</button>
+          <button type="submit" class="btn outline">Send Email</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <h3>SANJAI.V</h3>
+      <p>Crafting frontend experiences with code & creativity ✨</p>
+      <div class="social-icons">
+        <a href="https://github.com/SANJAI72" target="_blank"><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/sanjai-v-b745122b9?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank"><i class="fab fa-linkedin"></i></a>
+        <a href="https://www.instagram.com/sanjai._18?igsh=MXh1b3kyejhwM254cA==" target="_blank"><i class="fab fa-instagram"></i></a>
+      </div>
+      <p class="copyright">© 2025 Sanjai. All rights reserved.</p>
+   
